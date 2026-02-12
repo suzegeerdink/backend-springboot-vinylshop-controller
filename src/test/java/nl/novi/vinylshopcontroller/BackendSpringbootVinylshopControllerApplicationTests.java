@@ -1,4 +1,4 @@
-package org.suzegee.vinylshopcontroller;
+package nl.novi.vinylshopcontroller;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

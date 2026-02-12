@@ -8,7 +8,7 @@
         <version>4.0.2</version>
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
-    <groupId>org.suzegee</groupId>
+    <groupId>nl.novi</groupId>
     <artifactId>vinylshop-controller</artifactId>
     <version>0.0.1-SNAPSHOT</version>
     <name>backend-springboot-vinylshop-controller</name>
@@ -39,6 +39,12 @@
             <groupId>org.springframework.boot</groupId>
             <artifactId>spring-boot-starter-test</artifactId>
             <scope>test</scope>
+        </dependency>
+
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-web</artifactId>
+            <version>4.1.0-M1</version>
         </dependency>
     </dependencies>
 
