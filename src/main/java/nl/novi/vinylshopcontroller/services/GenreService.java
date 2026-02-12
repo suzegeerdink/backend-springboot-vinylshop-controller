@@ -1,5 +1,5 @@
-package org.suzegee.vinylshopcontroller.services;
-import org.suzegee.vinylshopcontroller.entities.Genre;
+package nl.novi.vinylshopcontroller.services;
+import nl.novi.vinylshopcontroller.entities.Genre;
 
 import org.springframework.stereotype.Service;
 

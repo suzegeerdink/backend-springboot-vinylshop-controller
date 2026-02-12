@@ -1,8 +1,8 @@
-package org.suzegee.vinylshopcontroller.controllers;
+package nl.novi.vinylshopcontroller.controllers;
 
 import org.springframework.web.bind.annotation.*;
-import org.suzegee.vinylshopcontroller.entities.Genre;
-import org.suzegee.vinylshopcontroller.services.GenreService;
+import nl.novi.vinylshopcontroller.entities.Genre;
+import nl.novi.vinylshopcontroller.services.GenreService;
 
 import java.util.List;
 

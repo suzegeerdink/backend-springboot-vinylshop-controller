@@ -1,4 +1,4 @@
-package org.suzegee.vinylshopcontroller.entities;
+package nl.novi.vinylshopcontroller.entities;
 
 public class Genre {
     /**

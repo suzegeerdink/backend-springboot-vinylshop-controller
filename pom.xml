@@ -8,7 +8,7 @@
         <version>4.0.2</version>
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
-    <groupId>org.suzegee</groupId>
+    <groupId>nl.novi</groupId>
     <artifactId>vinylshop-controller</artifactId>
     <version>0.0.1-SNAPSHOT</version>
     <name>backend-springboot-vinylshop-controller</name>
